@@ -1,76 +1,52 @@
-# 👋 Hi, I'm MONYtry
+# 👋 About me
+As I'm writing this I'm currently fifteen years old interested in **Cybersecurity, Networking, IoT and software development**.
+Completely self-taught, biggest Tech-Enthusiast. Always building and growing from mistakes #OpenSource
 
+# 📖 Languages
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Developer-3776AB?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Networking-TCP%2FSockets-00A67E?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Cybersecurity-Learning-E67E22?style=for-the-badge">
-  <img src="https://img.shields.io/badge/IoT-Smart%20Home-8E44AD?style=for-the-badge">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=cs,cpp,java,css,js,html,python"/>
+  </a>
 </p>
 
+# ⚙️ IDEs & Editors
 <p align="center">
-  <b>Developer focused on Python, Networking, Automation & Smart Home technologies.</b>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=arduino,eclipse,idea,vscode,visualstudio" />
+  </a>
 </p>
 
----
+# ⚙️ Technologies & Tools
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=linux,debian,ubuntu,discord" />
+  </a>
+</p>
 
-## 🚀 About Me
+# ℹ️ Statistics
+<p  align="center">
+  <img  width="400px" src="https://github-readme-streak-stats.herokuapp.com/?user=MONYtry&theme=radical">
+</p>
 
-I'm a developer who enjoys building practical applications and exploring how software interacts with the real world.
+# 🚀 Favorite Projects
+- Rebuilt Schedule One
+- ESP32 & Electronics Projects
+- Networking Tool 
+- Running a Home-Server (Ubuntu 24.04 LTS)
+- Fullstack-Discordbot (Self-Hosted)
+- Camera Surveillance System  
 
-My main interests are:
-
-🐍 **Python Development**  
-🌐 **Networking & Communication Systems**  
-🏠 **Smart Home / IoT Projects**  
-🔐 **Cybersecurity & Secure Programming**  
-⚙️ **Automation & Tools**
-
-I enjoy learning by creating projects that solve real problems.
-
----
-
-# 🛠️ Technologies & Skills
-
-### Languages
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=flat-square&logo=python)
-![Java](https://img.shields.io/badge/Java-Development-red?style=flat-square&logo=java)
-![C#](https://img.shields.io/badge/C%23-purple?style=flat-square&logo=csharp&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-Web-orange?style=flat-square&logo=html5)
-![JavaScript](https://img.shields.io/badge/JavaScript-303030?style=flat-square&logo=javascript&logoColor=yellow)
-![CSS](https://img.shields.io/badge/CSS-303030?style=flat-square&logo=css&logoColor=orange)
+# 📕Currently learning
+- Ethical hacking
+- Networking & Internet Infrastructure
+- Advanced Networking Concepts
 
 
-### Areas
-
-- 🌐 Network Programming
-- 🔌 API Integration
-- 🏠 IoT Development
-- 🔒 Security Concepts
-- 🖥️ Application Development
-- 🛠️ Automation
-- 🌐 Web Development
-
----
-
-# 📚 Currently Learning
-
-🚀 Advanced Python  
-🏗️ Software Architecture  
-🔐 Cybersecurity  
-🌐 Advanced Networking  
-⚙️ Automation Systems  
-
----
-
-# 📈 Goals
-
-My goal is to continuously improve as a developer by creating useful software, learning modern technologies, and building projects that combine programming with real-world applications.
-**Discord:** `anonym3753`
-
+# 🌟 Goals
+My goal is to grow as a person and become a Software Developer / Network Engieneer
 
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile!
+  Thanks for visiting my Profile ✨
 </p>
