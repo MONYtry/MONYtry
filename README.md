@@ -34,7 +34,7 @@ Completely self-taught, biggest Tech-Enthusiast. Always building and growing fro
 - Networking Tool 
 - Running a Home-Server (Ubuntu 24.04 LTS)
 - Fullstack-Discordbot (Self-Hosted)
-- Camera Surveillance System  
+- Minecraft-Plugins  
 
 # 📕Currently learning
 - Ethical hacking
