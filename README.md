@@ -5,14 +5,14 @@ Completely self-taught, biggest Tech-Enthusiast. Always building and growing fro
 # 📖 Languages
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cs,cpp,java,css,js,html,python"/>
+    <img src="https://skillicons.dev/icons?i=cs,c,java,css,js,html,python"/>
   </a>
 </p>
 
 # ⚙️ IDEs & Editors
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=arduino,eclipse,idea,vscode,visualstudio" />
+    <img src="https://skillicons.dev/icons?i=arduino,eclipse,idea,vscode,visualstudio,vim"/>
   </a>
 </p>
 
