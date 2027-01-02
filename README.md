@@ -38,7 +38,7 @@ Completely self-taught, biggest Tech-Enthusiast. Always building and growing fro
 
 # 📕Currently learning
 - Ethical hacking
-- Networking & Internet Infrastructure
+- Low Level Programming (C)
 - Advanced Networking Concepts
 
 
